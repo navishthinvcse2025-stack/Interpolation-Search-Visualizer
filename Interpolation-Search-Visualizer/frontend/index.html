@@ -1,0 +1,1043 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Interpolation Search Visualizer</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- =========================
+        NAVIGATION BAR
+========================== -->
+
+<nav>
+
+    <div class="logo">
+
+        <i class="fa-solid fa-magnifying-glass-chart"></i>
+
+        <span>Interpolation Search Visualizer</span>
+
+    </div>
+
+    <ul>
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#formula">Formula</a></li>
+
+        <li><a href="#visualizer">Visualizer</a></li>
+
+        <li><a href="#comparison">Comparison</a></li>
+
+        <li><a href="#complexity">Complexity</a></li>
+
+    </ul>
+
+</nav>
+
+<!-- =========================
+        HERO SECTION
+========================== -->
+
+<section id="home" class="hero">
+
+    <div class="hero-left">
+
+        <h1>
+
+            Learn
+
+            <span>Interpolation Search</span>
+
+            Step by Step
+
+        </h1>
+
+        <p>
+
+            Interpolation Search is an efficient searching algorithm
+            used for uniformly distributed sorted arrays.
+
+            This mini project explains the algorithm,
+            formula calculation,
+            visualization,
+            complexity analysis,
+            and comparison with Binary Search.
+
+        </p>
+
+        <a href="#visualizer">
+
+            <button>
+
+                Start Visualization
+
+            </button>
+
+        </a>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png"
+            alt="Search">
+
+    </div>
+
+</section>
+
+<!-- =========================
+        ABOUT
+========================== -->
+
+<section id="about">
+
+    <h2>
+
+        What is Interpolation Search?
+
+    </h2>
+
+    <p class="section-text">
+
+        Interpolation Search is an improved searching technique that
+        estimates the probable position of the target element instead
+        of always checking the middle element.
+
+        It performs better than Binary Search when the data is
+        uniformly distributed.
+
+    </p>
+
+    <div class="about-container">
+
+        <div class="about-card">
+
+            <i class="fa-solid fa-bolt"></i>
+
+            <h3>Fast Searching</h3>
+
+            <p>
+
+                Estimates the probable position
+                of the element before searching.
+
+            </p>
+
+        </div>
+
+        <div class="about-card">
+
+            <i class="fa-solid fa-list-ol"></i>
+
+            <h3>Sorted Array</h3>
+
+            <p>
+
+                Works only on
+                sorted arrays.
+
+            </p>
+
+        </div>
+
+        <div class="about-card">
+
+            <i class="fa-solid fa-chart-line"></i>
+
+            <h3>Uniform Data</h3>
+
+            <p>
+
+                Gives excellent performance
+                when data is uniformly distributed.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        FEATURES
+========================== -->
+
+<section class="features">
+
+    <h2>
+
+        Project Features
+
+    </h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-eye"></i>
+
+            <h3>Visualization</h3>
+
+            <p>
+
+                Understand the search process
+                visually.
+
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-calculator"></i>
+
+            <h3>Formula</h3>
+
+            <p>
+
+                Shows the complete formula
+                calculation.
+
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-arrow-right-arrow-left"></i>
+
+            <h3>Comparison</h3>
+
+            <p>
+
+                Compare with Binary Search.
+
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-clock"></i>
+
+            <h3>Complexity</h3>
+
+            <p>
+
+                Best, Average and Worst
+                Time Complexity.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        FORMULA
+========================== -->
+
+<section id="formula">
+
+    <h2>
+
+        Mathematical Formula
+
+    </h2>
+
+    <div class="formula-card">
+
+        <h3>
+
+            Position =
+            Low +
+
+            ((Target − Array[Low]) × (High − Low))
+
+            /
+
+            (Array[High] − Array[Low])
+
+        </h3>
+
+    </div>
+
+    <div class="formula-info">
+
+        <div class="formula-item">
+
+            <h4>Low</h4>
+
+            <p>
+
+                Starting index of the array.
+
+            </p>
+
+        </div>
+
+        <div class="formula-item">
+
+            <h4>High</h4>
+
+            <p>
+
+                Ending index of the array.
+
+            </p>
+
+        </div>
+
+        <div class="formula-item">
+
+            <h4>Target</h4>
+
+            <p>
+
+                Element to be searched.
+
+            </p>
+
+        </div>
+
+        <div class="formula-item">
+
+            <h4>Position</h4>
+
+            <p>
+
+                Estimated location of the target.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- =========================
+        VISUALIZER
+========================== -->
+
+<section id="visualizer">
+
+    <h2>
+
+        Interpolation Search Visualization
+
+    </h2>
+
+    <p class="section-text">
+
+        Enter a sorted array and the target value to visualize
+        the working of Interpolation Search.
+
+    </p>
+
+    <div class="input-section">
+
+        <div class="input-box">
+
+            <label>
+
+                Sorted Array
+
+            </label>
+
+            <input
+                type="text"
+                id="arrayInput"
+                placeholder="Example : 2,5,8,12,18,25,30,40,50">
+
+        </div>
+
+        <div class="input-box">
+
+            <label>
+
+                Target Element
+
+            </label>
+
+            <input
+                type="number"
+                id="targetInput"
+                placeholder="Example : 25">
+
+        </div>
+
+    </div>
+
+    <div class="button-group">
+
+        <button id="searchBtn">
+
+            <i class="fa-solid fa-play"></i>
+
+            Visualize Search
+
+        </button>
+
+        <button id="resetBtn">
+
+            <i class="fa-solid fa-rotate-right"></i>
+
+            Reset
+
+        </button>
+
+    </div>
+
+</section>
+
+<!-- =========================
+        ARRAY DISPLAY
+========================== -->
+
+<section id="arraySection">
+
+    <h2>
+        Array Visualization
+    </h2>
+
+    <div id="arrayContainer">
+
+    </div>
+
+    <div class="legend">
+
+        <div class="legend-box">
+
+            <span class="color low-color"></span>
+
+            Low
+
+        </div>
+
+        <div class="legend-box">
+
+            <span class="color high-color"></span>
+
+            High
+
+        </div>
+
+        <div class="legend-box">
+
+            <span class="color current-color"></span>
+
+            Estimated Position
+
+        </div>
+
+        <div class="legend-box">
+
+            <span class="color found-color"></span>
+
+            Target Found
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      STEP BY STEP
+========================== -->
+
+<section id="steps">
+
+    <h2>
+
+        Step-by-Step Explanation
+
+    </h2>
+
+    <div id="stepsContainer">
+
+        <div class="step-card">
+
+            Click
+            <strong>Visualize Search</strong>
+            to begin the search.
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      FORMULA CALCULATION
+========================== -->
+
+<section id="formulaCalculation">
+
+    <h2>
+
+        Formula Calculation
+
+    </h2>
+
+    <div class="formula-display">
+
+        <h3>
+
+            General Formula
+
+        </h3>
+
+        <div class="formula-main">
+
+            Position =
+            Low +
+
+            ((Target − Array[Low]) × (High − Low))
+
+            /
+
+            (Array[High] − Array[Low])
+
+        </div>
+
+    </div>
+
+    <div id="formulaExplanation">
+
+        <div class="formula-step">
+
+            Formula calculation will appear here.
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      SEARCH RESULT
+========================== -->
+
+<section id="result">
+
+    <h2>
+
+        Search Result
+
+    </h2>
+
+    <div class="result-container">
+
+        <div class="result-card">
+
+            <h3>
+
+                Status
+
+            </h3>
+
+            <p id="statusText">
+
+                Waiting...
+
+            </p>
+
+        </div>
+
+        <div class="result-card">
+
+            <h3>
+
+                Position
+
+            </h3>
+
+            <p id="indexText">
+
+                -
+
+            </p>
+
+        </div>
+
+        <div class="result-card">
+
+            <h3>
+
+                Comparisons
+
+            </h3>
+
+            <p id="comparisonText">
+
+                -
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      PSEUDOCODE
+========================== -->
+
+<section id="algorithm">
+
+    <h2>
+
+        Interpolation Search Algorithm
+
+    </h2>
+
+    <pre class="algorithm-box">
+
+    INTERPOLATION_SEARCH(arr, target)
+    low ← 0
+    high ← length(arr) - 1
+
+    WHILE low ≤ high AND target ≥ arr[low] AND target ≤ arr[high]
+        IF low = high THEN
+            IF arr[low] = target THEN
+                RETURN low
+            ELSE
+                RETURN -1
+            ENDIF
+        ENDIF
+
+        pos ← low + ((target - arr[low]) × (high - low)) / (arr[high] - arr[low])
+
+        IF arr[pos] = target THEN
+            RETURN pos
+        ELSE IF arr[pos] < target THEN
+            low ← pos + 1
+        ELSE
+            high ← pos - 1
+        ENDIF
+    ENDWHILE
+
+    RETURN -1
+END
+    </pre>
+
+</section>
+<!-- =========================
+      BINARY SEARCH
+========================== -->
+
+<section id="binary">
+
+    <h2>
+
+        Binary Search Visualization
+
+    </h2>
+
+    <p class="section-text">
+
+        Binary Search always checks the middle element of the sorted array.
+
+    </p>
+
+    <div id="binarySteps">
+
+        <div class="step-card">
+
+            Binary Search steps will appear here.
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      COMPARISON
+========================== -->
+
+<section id="comparison">
+
+    <h2>
+
+        Interpolation Search vs Binary Search
+
+    </h2>
+
+    <table>
+
+        <thead>
+
+            <tr>
+
+                <th>Feature</th>
+                <th>Interpolation Search</th>
+                <th>Binary Search</th>
+
+            </tr>
+
+        </thead>
+
+        <tbody>
+
+            <tr>
+
+                <td>Searching Method</td>
+
+                <td>Estimated Position</td>
+
+                <td>Middle Element</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Suitable For</td>
+
+                <td>Uniformly Distributed Data</td>
+
+                <td>Any Sorted Array</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Best Case</td>
+
+                <td>O(1)</td>
+
+                <td>O(1)</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Average Case</td>
+
+                <td>O(log log n)</td>
+
+                <td>O(log n)</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Worst Case</td>
+
+                <td>O(n)</td>
+
+                <td>O(log n)</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Space Complexity</td>
+
+                <td>O(1)</td>
+
+                <td>O(1)</td>
+
+            </tr>
+
+            <tr>
+
+                <td>Comparisons</td>
+
+                <td id="interpolationComparisons">-</td>
+
+                <td id="binaryComparisons">-</td>
+
+            </tr>
+
+        </tbody>
+
+    </table>
+
+</section>
+
+<!-- =========================
+      TIME COMPLEXITY
+========================== -->
+
+<section id="complexity">
+
+    <h2>
+
+        Time Complexity Analysis
+
+    </h2>
+
+    <div class="complexity-grid">
+
+        <div class="complexity-card">
+
+            <h3>
+
+                Interpolation Search
+
+            </h3>
+
+            <p><strong>Best :</strong> O(1)</p>
+
+            <p><strong>Average :</strong> O(log log n)</p>
+
+            <p><strong>Worst :</strong> O(n)</p>
+
+            <p><strong>Space :</strong> O(1)</p>
+
+        </div>
+
+        <div class="complexity-card">
+
+            <h3>
+
+                Binary Search
+
+            </h3>
+
+            <p><strong>Best :</strong> O(1)</p>
+
+            <p><strong>Average :</strong> O(log n)</p>
+
+            <p><strong>Worst :</strong> O(log n)</p>
+
+            <p><strong>Space :</strong> O(1)</p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      ADVANTAGES
+========================== -->
+
+<section id="advantages">
+
+    <h2>
+
+        Advantages
+
+    </h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <h3>Fast</h3>
+
+            <p>
+
+                Faster than Binary Search for uniformly distributed data.
+
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <h3>Efficient</h3>
+
+            <p>
+
+                Reduces unnecessary comparisons.
+
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-circle-check"></i>
+
+            <h3>Simple</h3>
+
+            <p>
+
+                Easy to understand and implement.
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      DISADVANTAGES
+========================== -->
+
+<section id="disadvantages">
+
+    <h2>
+
+        Disadvantages
+
+    </h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-circle-xmark"></i>
+
+            <h3>Sorted Array Required</h3>
+
+            <p>
+
+                Works only on sorted arrays.
+
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-circle-xmark"></i>
+
+            <h3>Uniform Data</h3>
+
+            <p>
+
+                Performance decreases for non-uniform data.
+
+            </p>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-circle-xmark"></i>
+
+            <h3>Worst Case</h3>
+
+            <p>
+
+                Worst case time complexity is O(n).
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      APPLICATIONS
+========================== -->
+
+<section id="applications">
+
+    <h2>
+
+        Applications
+
+    </h2>
+
+    <div class="feature-grid">
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-book"></i>
+
+            <h3>Dictionary Search</h3>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <h3>Phone Directory</h3>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-database"></i>
+
+            <h3>Database Indexing</h3>
+
+        </div>
+
+        <div class="feature-box">
+
+            <i class="fa-solid fa-user-graduate"></i>
+
+            <h3>Student Records</h3>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- =========================
+      FOOTER
+========================== -->
+
+<footer>
+
+    <div class="footer-content">
+
+        <h2>
+
+            Interpolation Search Visualizer
+
+        </h2>
+
+        <p>
+
+            Design and Analysis of Algorithms Mini Project
+
+        </p>
+
+        
+        <hr>
+
+        <p>
+
+            © 2026 All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="/script.js"></script>
+
+</body>
+
+</html>
